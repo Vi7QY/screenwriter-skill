@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-green.svg)](https://agentskills.io)
 [![Iron Rules](https://img.shields.io/badge/Iron%20Rules-38-blue.svg)](#创作铁律)
+[![在线试用 内容负责人编剧审稿](https://socialistic.ai/api/embed/screenwriter-skill-e5bbdf?lang=zh)](https://socialistic.ai/zh/skill/screenwriter-skill-e5bbdf?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=badge)
 
 [中文](#概述) | [English](#overview)
 
@@ -39,30 +40,34 @@
 - 📝 **短剧/漫剧编剧** — 写完本子先自查，交稿前心里有数
 - 🎯 **内容负责人/制片** — 审稿效率翻倍，从6小时压缩到2小时
 - 🏢 **内容制作公司** — 统一团队的审稿标准和评价语言
-- 🎓 **编剧学习者** — 37条实战铁律就是最好的教材
+- 🎓 **编剧学习者** — 38条实战铁律就是最好的教材
 
 ---
 
 ## 快速开始
+
+### 在线试用（免本地配置）
+
+无需克隆仓库或配置本地 Agent 目录，可直接[在浏览器中运行内容负责人编剧审稿](https://socialistic.ai/zh/skill/screenwriter-skill-e5bbdf?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)——粘贴剧本第一集，或发送「名称+题材+梗概+人物小传」（也支持上传 PDF/文档），即可生成【选题判断】【第一集审核】【改稿建议】。
 
 ### 安装
 
 **WorkBuddy：**
 ```bash
 cd ~/.workbuddy/skills/
-git clone https://github.com/你的用户名/screenwriter-skill.git
+git clone https://github.com/Vi7QY/screenwriter-skill.git
 ```
 
 **Claude Code：**
 ```bash
 cd ~/.claude/skills/
-git clone https://github.com/你的用户名/screenwriter-skill.git
+git clone https://github.com/Vi7QY/screenwriter-skill.git
 ```
 
 **Cursor：**
 ```bash
 cd .cursor/skills/
-git clone https://github.com/你的用户名/screenwriter-skill.git
+git clone https://github.com/Vi7QY/screenwriter-skill.git
 ```
 
 ### 使用
@@ -158,7 +163,7 @@ screenwriter-skill/
 ├── README.md                 # 你正在看的这个文件
 ├── LICENSE                   # MIT 协议
 ├── references/
-│   └── iron_rules.md         # 37条创作铁律完整版（带分类和来源）
+│   └── iron_rules.md         # 38条创作铁律完整版（带分类和来源）
 ├── templates/
 │   ├── review_template.md    # 审稿报告模板
 │   └── checklist.md          # 快速检查清单（可打印）
@@ -237,17 +242,19 @@ It distills the script review methodology of a content director with 5+ years of
 
 ### Quick Start
 
+To test the review workflow in a browser without local setup, [run Content Lead Screenwriting Review online](https://socialistic.ai/en/skill/screenwriter-skill-e5bbdf?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink) (paste Episode 1 or send title + genre + synopsis + character bios, or upload a script file).
+
 ```bash
 # WorkBuddy
-cd ~/.workbuddy/skills/ && git clone https://github.com/YOUR_USERNAME/screenwriter-skill.git
+cd ~/.workbuddy/skills/ && git clone https://github.com/Vi7QY/screenwriter-skill.git
 
 # Claude Code
-cd ~/.claude/skills/ && git clone https://github.com/YOUR_USERNAME/screenwriter-skill.git
+cd ~/.claude/skills/ && git clone https://github.com/Vi7QY/screenwriter-skill.git
 ```
 
 After installation, say "review this script" or "审剧本" to activate.
 
-### 37 Iron Rules
+### 38 Iron Rules
 
 The skill includes 38 battle-tested creative rules across 6 categories: Structure & Pacing, Characters, Dialogue, Emotional Payoff, Romance, and World-building. All rules are derived from real production experience and hit show analysis.
 
